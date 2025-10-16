@@ -1,0 +1,5 @@
+pandas
+pyiceberg 
+duckdb 
+pyarrow
+sqlalchemy
